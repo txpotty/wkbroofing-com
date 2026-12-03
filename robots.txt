@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wkbroofing.com/sitemap.xml
